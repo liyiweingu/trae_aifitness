@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "引体向上",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "1. 双手正握单杠，握距与肩同宽（掌心朝上）；2. 身体悬垂、双臂完全伸直，向上拉起直至下巴超过单杠；3. 缓慢回到起始位置，重复动作。",
+    "MuscleWiki_Equipment_健身器械": "单杠"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "单臂哑铃划船",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "1. 非工作侧手臂支撑在稳固物体上（如训练凳或箱子），双脚前后分立，工作侧腿在后；2. 尽量使躯干与地面平行，以增加活动范围；3. 工作侧手臂自然下垂，向后拉动肘部，想象腋下夹着一个网球并在每次重复时收紧。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃反向弯举",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "1. 用俯握（掌心向下）姿势握住哑铃，若手腕不适，可采用无拇指握法；2. 屈肘至肱二头肌贴紧前臂，注意避免肘部向外张开。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃反向弯举",
+    "MuscleWiki_Difficulty_难度": "高级",
+    "MuscleWiki_Description_描述": "1. 采用双正握姿势，握距约与肩同宽，屈肘时保持肘部内收，避免外展；2. 弯举至前臂紧贴肱二头肌，每次动作底部完全伸直肘关节。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  }
+]

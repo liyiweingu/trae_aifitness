@@ -1,0 +1,5 @@
+<view class="login">
+  <view class="title">登录</view>
+  <button class="primary" open-type="getUserInfo" bindtap="getProfile">获取用户信息</button>
+  <button class="primary" bindtap="doLogin">登录并继续</button>
+</view>

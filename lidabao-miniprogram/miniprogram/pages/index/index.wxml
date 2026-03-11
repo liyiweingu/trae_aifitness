@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="title" bindlongpress="toggleDev">李大宝</view>
+  <view class="slogan">不知道吃啥？问大宝。</view>
+  <button class="primary" bindtap="goChat">开始问大宝</button>
+  <button wx:if="{{dev}}" bindtap="checkCloud">云能力健康检查</button>
+</view>

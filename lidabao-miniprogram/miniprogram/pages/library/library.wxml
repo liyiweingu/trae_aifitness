@@ -1,0 +1,9 @@
+<view class="library">
+  <view class="title">做菜教程库</view>
+  <block wx:for="{{list}}" wx:key="id">
+    <view class="item" bindtap="open" data-url="{{item.link}}">
+      <view class="name">{{item.name}}</view>
+      <view class="meta">{{item.category}} · {{item.duration}}分钟</view>
+    </view>
+  </block>
+</view>

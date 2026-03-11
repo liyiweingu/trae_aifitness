@@ -1,0 +1,64 @@
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.messages {
+  flex: 1;
+  padding: 12px;
+}
+.msg {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.msg.user {
+  align-self: flex-end;
+  background: #07c160;
+  color: #fff;
+}
+.msg.bot {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #eee;
+}
+.actions {
+  display: flex;
+  padding: 8px 12px;
+  border-top: 1px solid #eee;
+  background: #fff;
+}
+.input {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  margin-right: 8px;
+}
+.send {
+  background: #07c160;
+  color: #fff;
+}
+.tools {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #fff;
+}
+.view {
+  background: #576b95;
+  color: #fff;
+}
+.cook {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.picker {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}

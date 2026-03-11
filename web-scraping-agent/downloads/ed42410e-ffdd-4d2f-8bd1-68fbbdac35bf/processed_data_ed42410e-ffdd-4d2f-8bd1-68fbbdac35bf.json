@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃银背耸肩",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "双脚与肩同宽站立，双手持杠铃置于体前，略宽于肩；屈髋向前，膝盖微屈，保持背部挺直；收紧肩胛骨，仿佛让两侧肩胛骨相互靠近；然后放松耸肩。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "绳索30度耸肩",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "在交叉绳索机两侧底部安装手柄附件；双手各握一手柄，身体居中站立，手臂自然下垂；将肩胛骨向上并向耳朵方向提起，再控制肩胛骨下沉回到起始位置。",
+    "MuscleWiki_Equipment_健身器械": "绳索训练器"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃耸肩",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "直立站立，双手各持一只哑铃，向上提起肩胛骨，在顶端保持一秒挤压感。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃直立划船",
+    "MuscleWiki_Difficulty_难度": "高级",
+    "MuscleWiki_Description_描述": "采用双正握法，握距约与肩同宽；将肘部垂直向上拉向天花板，目标是将杠铃提至下巴高度或略高。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  }
+]

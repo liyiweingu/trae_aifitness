@@ -1,0 +1,23 @@
+<view class="container">
+  <video class="exercise-video" src="{{exercise.video_url}}" controls wx:if="{{exercise.video_url}}"></video>
+  <view class="no-video" wx:else>暂无视频</view>
+
+  <view class="content-section">
+    <view class="title">{{exercise.name}}</view>
+    <view class="meta-row">
+      <view class="tag">{{exercise.muscles.name}}</view>
+      <view class="tag difficulty">{{exercise.difficulty}}</view>
+    </view>
+    
+    <view class="section-title">动作要领</view>
+    <view class="description">{{exercise.instructions}}</view>
+
+    <view class="section-title">安全提示</view>
+    <view class="description">{{exercise.safety_tips || '无特别提示'}}</view>
+
+    <view class="section-title">所需器械</view>
+    <view class="equipment-list">
+      <view class="equip-item">{{exercise.equipment_type}}</view>
+    </view>
+  </view>
+</view>

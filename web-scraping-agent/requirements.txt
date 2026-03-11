@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+playwright
+beautifulsoup4
+openai
+pydantic
+python-dotenv
+sqlalchemy
+aiofiles
+httpx
+requests

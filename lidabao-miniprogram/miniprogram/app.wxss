@@ -1,0 +1,16 @@
+page {
+  background-color: #f7f8fa;
+}
+.primary {
+  background-color: #07c160;
+  color: #fff;
+  border: none;
+}
+.title {
+  font-size: 28px;
+  font-weight: 600;
+}
+.slogan {
+  color: #666;
+  margin-top: 8px;
+}

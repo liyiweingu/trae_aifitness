@@ -1,0 +1,22 @@
+<view class="family">
+  <view class="title">家庭画像</view>
+  <view class="field">
+    <text>是否有锅</text>
+    <switch checked="{{portrait.hasPot}}" bindchange="togglePot"></switch>
+  </view>
+  <view class="field">
+    <text>灶具类型</text>
+    <picker mode="selector" range="{{stoveOptions}}" value="{{stoveIndex}}" bindchange="changeStove">
+      <view class="picker">{{portrait.stove}}</view>
+    </picker>
+  </view>
+  <view class="field">
+    <text>常用厨具</text>
+    <checkbox-group bindchange="changeUtensils">
+      <label wx:for="{{utensilOptions}}" wx:key="name" class="checkbox">
+        <checkbox value="{{item.name}}" checked="{{portrait.utensils.indexOf(item.name)>-1}}"/><text>{{item.label}}</text>
+      </label>
+    </checkbox-group>
+  </view>
+  <button class="primary" bindtap="save">保存</button>
+</view>

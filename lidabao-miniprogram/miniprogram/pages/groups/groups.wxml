@@ -1,0 +1,17 @@
+<view class="groups">
+  <view class="title">选择家庭群组</view>
+  <block wx:for="{{list}}" wx:key="id">
+    <view class="item">
+      <radio checked="{{item.id===currentId}}" value="{{item.id}}" bindtap="select" data-id="{{item.id}}"></radio>
+      <view class="name">{{item.name}}</view>
+      <button size="mini" bindtap="editMembers" data-id="{{item.id}}">成员</button>
+      <button size="mini" bindtap="editPortrait" data-id="{{item.id}}">画像</button>
+      <button size="mini" bindtap="editRoles" data-id="{{item.id}}">角色</button>
+    </view>
+  </block>
+  <view class="new">
+    <input placeholder="新群组名称" value="{{name}}" bindinput="onName"/>
+    <button class="primary" bindtap="create">创建并选择</button>
+  </view>
+  <button class="primary" bindtap="goChat">开始问大宝</button>
+</view>

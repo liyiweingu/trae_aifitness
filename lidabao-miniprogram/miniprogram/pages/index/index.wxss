@@ -1,0 +1,25 @@
+.container {
+  padding: 32px;
+}
+.title {
+  margin-top: 48px;
+  text-align: center;
+}
+.slogan {
+  text-align: center;
+  margin: 12px 0 24px;
+}
+.primary {
+  margin: 0 24px;
+}
+.today {
+  margin-top: 24px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+}
+.today-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}

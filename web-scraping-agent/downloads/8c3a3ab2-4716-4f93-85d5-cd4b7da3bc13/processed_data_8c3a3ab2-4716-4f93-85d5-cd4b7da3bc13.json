@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "壶铃农夫行走",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "双手各持一个壶铃，保持肩胛骨向后收紧，按指定时长行走。",
+    "MuscleWiki_Equipment_健身器械": "壶铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃片夹握农夫行走",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "站直身体，双手各用指尖夹住两个杠铃片，按目标距离或时间行走。",
+    "MuscleWiki_Equipment_健身器械": "杠铃片"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃片夹握硬拉",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "双脚与肩同宽站立，杠铃片置于双脚之间；屈身用双手拇指和手指均匀捏住杠铃片上边缘；保持背部挺直、胸部抬起、核心收紧，将杠铃片贴近身体拉起；有控制地还原至地面，全程保持良好姿势。",
+    "MuscleWiki_Equipment_健身器械": "杠铃片"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃单侧提箱硬拉",
+    "MuscleWiki_Difficulty_难度": "高级",
+    "MuscleWiki_Description_描述": "双脚髋部宽度站立，单侧手持杠铃，掌心朝向大腿；核心收紧、背部挺直，屈髋屈膝将杠铃下放至地面；到达地面后，用腿部和臀部发力，脚跟蹬地，伸展髋膝回到起始位置；完成目标次数后换另一侧重复。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  }
+]

@@ -1,0 +1,5 @@
+<view class="feedback">
+  <view class="title">实用反馈</view>
+  <textarea placeholder="写下你的建议或体验" value="{{content}}" bindinput="onInput" class="area"></textarea>
+  <button class="primary" bindtap="submit">提交</button>
+</view>

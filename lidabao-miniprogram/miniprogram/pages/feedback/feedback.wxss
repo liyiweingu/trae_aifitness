@@ -1,0 +1,16 @@
+.feedback {
+  padding: 16px;
+}
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.area {
+  min-height: 120px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+}
+.primary {
+  margin-top: 12px;
+}

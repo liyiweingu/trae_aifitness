@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "引体向上（正握）",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "1. 用正握姿势（掌心朝外）抓住单杠，双手间距略宽于肩，手臂和肩膀完全伸展；2. 将身体拉起，直到下巴超过单杠；3. 缓慢将身体降回起始位置。",
+    "MuscleWiki_Equipment_健身器械": "单杠"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "绳索高位祈祷式下拉",
+    "MuscleWiki_Difficulty_难度": "高级",
+    "MuscleWiki_Description_描述": "1. 可使用任意附件，绳索调至器械最高位置；2. 握住附件并向后走几步，臀部向后推呈前倾姿势，耳朵位于双臂之间；3. 以肩关节发力启动动作（而非肘关节），屈肩前推髋部，直至髋部触碰附件。",
+    "MuscleWiki_Equipment_健身器械": "绳索训练设备"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "单臂哑铃划船",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "1. 用非工作侧手臂支撑在稳固物体上（如训练凳、箱子），双脚前后分立，工作侧腿在后；2. 尽量使躯干与地面平行，以增加活动幅度；3. 工作侧手臂自然下垂，然后向后拉肘，想象腋下夹着一个网球并在每次重复时收紧。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": " chin-ups（反握引体向上）",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "1. 用反握姿势（掌心朝上）抓住单杠，双手间距与肩同宽；2. 身体悬垂、手臂完全伸直，向上拉起直至下巴超过单杠；3. 缓慢回到起始位置，重复动作。",
+    "MuscleWiki_Equipment_健身器械": "单杠"
+  }
+]

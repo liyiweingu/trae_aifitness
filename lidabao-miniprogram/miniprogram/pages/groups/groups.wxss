@@ -1,0 +1,28 @@
+.groups {
+  padding: 16px;
+}
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.name {
+  flex: 1;
+}
+.new {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.primary {
+  margin-top: 12px;
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃卧推",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "平躺在训练凳上，双脚踩地。双手伸直，从支架上取下杠铃。将杠铃缓慢下放至胸部中段，然后推起直至手臂完全伸直。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "俯卧撑",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "双手稳稳撑在地面，位于肩膀正下方。背部放平，使全身呈一条直线，缓慢降低身体；收紧肩胛骨并向后向下拉动，手肘贴近身体；呼气的同时推起回到起始位置。",
+    "MuscleWiki_Equipment_健身器械": "徒手训练"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃上斜卧推",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "平躺在上斜训练凳上，双脚踩地。双手持哑铃举至手臂伸直。将哑铃缓慢下放至胸部中段，然后推起直至手臂完全伸直。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "器械夹胸",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "调整座椅高度使手柄与胸部齐平，坐稳后握住手柄，手肘微屈。缓慢将手柄向前合拢，保持张力，专注挤压胸部肌肉；有控制地将手柄还原至起始位置，全程保持挺胸。",
+    "MuscleWiki_Equipment_健身器械": "器械"
+  }
+]

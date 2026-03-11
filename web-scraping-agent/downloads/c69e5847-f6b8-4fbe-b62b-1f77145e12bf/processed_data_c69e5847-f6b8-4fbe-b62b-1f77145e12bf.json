@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "手平板支撑",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "从跪姿开始，双手置于地面；抬起膝盖离开地面，在此姿势下保持背部平直。",
+    "MuscleWiki_Equipment_健身器械": "徒手训练"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃卷腹",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "以略宽于肩的握距握住杠铃，将杠铃推举至头顶上方并保持肘关节伸直；收缩腹部完成坐起动作，目标是使躯干呈垂直状态，同时保持杠铃始终位于头顶上方。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃俄罗斯转体",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "坐在地板上，屈膝屈髋呈90度角；双脚离地悬空（若难度过大可先让脚跟接触地面）；旋转上脊柱以激活斜肌。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "仰卧举腿",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "仰卧于地面，双臂掌心向下置于身体两侧；双腿并拢并尽可能伸直；缓慢将双腿抬升至90度角，在最高点稍作停顿（或抬至能力所及最高点），再缓慢放下；动作全程需缓慢进行，避免借助惯性，以最大化训练效果。",
+    "MuscleWiki_Equipment_健身器械": "徒手训练"
+  }
+]

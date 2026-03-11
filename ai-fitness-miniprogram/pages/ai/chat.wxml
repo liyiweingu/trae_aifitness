@@ -1,0 +1,15 @@
+<view class="container chat-container">
+  <scroll-view class="chat-list" scroll-y="true" scroll-top="{{scrollTop}}">
+    <block wx:for="{{messages}}" wx:key="id">
+      <view class="message {{item.role === 'user' ? 'user-message' : 'ai-message'}}">
+        <image class="avatar" src="{{item.role === 'user' ? '/images/user.png' : '/images/ai.png'}}"></image>
+        <view class="content">{{item.content}}</view>
+      </view>
+    </block>
+    <view class="loading" wx:if="{{isLoading}}">大宝正在思考...</view>
+  </scroll-view>
+  <view class="input-area">
+    <input class="input-box" value="{{inputValue}}" bindinput="handleInput" placeholder="输入问题..." />
+    <button class="send-btn" bindtap="handleSend">发送</button>
+  </view>
+</view>

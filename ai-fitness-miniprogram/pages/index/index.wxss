@@ -1,0 +1,102 @@
+.container {
+  padding: 20rpx;
+  background-color: #f8f8f8;
+}
+
+.header {
+  padding: 30rpx 0;
+}
+
+.greeting {
+  font-size: 40rpx;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #FF6B35;
+}
+
+.date {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 10rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-top: 40rpx;
+  margin-bottom: 20rpx;
+}
+
+.goals-scroll {
+  display: flex;
+  white-space: nowrap;
+  padding-bottom: 20rpx;
+}
+
+.goal-item {
+  display: inline-block;
+  width: 200rpx;
+  height: 200rpx;
+  background: white;
+  border-radius: 16rpx;
+  margin-right: 20rpx;
+  text-align: center;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.05);
+}
+
+.goal-icon {
+  font-size: 60rpx;
+  margin-bottom: 10rpx;
+}
+
+.goal-name {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.muscle-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.muscle-item {
+  width: 48%;
+  background: white;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  padding: 30rpx;
+  text-align: center;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.05);
+}
+
+.muscle-name {
+  font-size: 30rpx;
+  color: #333;
+}
+
+.ai-fab {
+  position: fixed;
+  bottom: 40rpx;
+  right: 40rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background: #FF6B35;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20rpx;
+  box-shadow: 0 8rpx 16rpx rgba(255,107,53,0.3);
+}
+
+.ai-icon {
+  width: 40rpx;
+  height: 40rpx;
+  margin-bottom: 5rpx;
+}

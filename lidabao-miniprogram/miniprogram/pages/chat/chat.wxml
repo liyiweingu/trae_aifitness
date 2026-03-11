@@ -1,0 +1,20 @@
+<view class="chat">
+  <scroll-view scroll-y class="messages">
+    <block wx:for="{{messages}}" wx:key="index">
+      <view class="{{item.role==='user'?'msg user':'msg bot'}}">{{item.text}}</view>
+    </block>
+  </scroll-view>
+  <view class="actions">
+    <input class="input" placeholder="今天吃啥？" value="{{input}}" bindinput="onInput"/>
+    <button class="send" bindtap="send">发送</button>
+  </view>
+  <view class="tools">
+    <button wx:if="{{recipeLink}}" class="view" bindtap="viewRecipe">查看做法</button>
+    <view wx:if="{{recipeLink}}" class="cook">
+      <picker mode="selector" range="{{cookCandidates}}" value="{{cookIndex}}" bindchange="changeCook">
+        <view class="picker">谁来做：{{cookCandidates[cookIndex]}}</view>
+      </picker>
+      <button class="primary" bindtap="confirmPlan">确定今日菜单</button>
+    </view>
+  </view>
+</view>

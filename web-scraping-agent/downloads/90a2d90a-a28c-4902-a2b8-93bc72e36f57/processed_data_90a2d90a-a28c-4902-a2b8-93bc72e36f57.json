@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "手侧平板支撑",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "用手掌压向地面，抬起臀部离开地面；打开胸部并保持该姿势指定时间。",
+    "MuscleWiki_Equipment_健身器械": "徒手训练"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "肘侧平板支撑",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "用肘部压向地面；抬起臀部离开地面并保持该姿势指定时间；确保胸部不向前或向后倾斜。",
+    "MuscleWiki_Equipment_健身器械": "徒手训练"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃俄罗斯转体",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "坐在地上，屈膝屈髋呈90度角；双脚应悬空离地（若难度过大可先让脚跟接触地面）；旋转上脊柱以激活斜肌。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "壶铃风车",
+    "MuscleWiki_Difficulty_难度": "高级",
+    "MuscleWiki_Description_描述": "双脚略宽于肩站立，单手持壶铃举过头顶；保持双腿伸直且壶铃始终在头顶上方，将放松的手臂向下靠近地面，同时身体向举起手臂的一侧扭转；回到起始姿势，骨盆前倾，重复动作。",
+    "MuscleWiki_Equipment_健身器械": "壶铃"
+  }
+]

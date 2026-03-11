@@ -1,0 +1,28 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": [
+      "Barbell Bench Press",
+      "Push Up",
+      "Dumbbell Incline Bench Press",
+      "Machine Pec Fly"
+    ],
+    "MuscleWiki_Difficulty_难度等级": [
+      "Intermediate",
+      "Beginner",
+      "Beginner",
+      "Novice"
+    ],
+    "MuscleWiki_Description_描述": [
+      "1. Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.\n2. Lower the bar to your mid chest\n3. Raise the bar until you've locked your elbows.",
+      "1. Place your hands firmly on the ground, directly under shoulders.\n2. Flatten your back so your entire body is straight and slowly lower your body\n3. Draw shoulder blades back and down, keeping elbows tucked close to your body\n4. Exhale as you push back to the starting position.",
+      "1. Lay flat on the incline bench with your feet on the ground. Raise the dumbbells until you have straight arms.\n2. Lower the dumbbells to your mid chest\n3. Raise the dumbbells until you've locked your elbows.",
+      "1. Adjust seat height so handles align with chest. Sit and grip handles with elbows slightly bent.\n2. Slowly bring handles together in front, keeping tension. Focus on squeezing chest muscles.\n3. Return handles to starting position with controlled motion. Keep chest up throughout. Repeat for reps."
+    ],
+    "MuscleWiki_Equipment_健身器械": [
+      "杠铃",
+      "徒手训练",
+      "哑铃",
+      "器械"
+    ]
+  }
+]

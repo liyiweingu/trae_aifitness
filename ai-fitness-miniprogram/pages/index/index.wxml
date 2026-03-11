@@ -1,0 +1,30 @@
+<view class="container">
+  <!-- Header -->
+  <view class="header">
+    <view class="greeting">准备好开始<text class="highlight">今天的训练</text>了吗？</view>
+    <view class="date">{{date}}</view>
+  </view>
+
+  <!-- Goals Scroll View -->
+  <view class="section-title">热门训练目标</view>
+  <scroll-view class="goals-scroll" scroll-x="true" enable-flex="true">
+    <view class="goal-item" wx:for="{{goals}}" wx:key="id" bindtap="selectGoal" data-id="{{item.id}}">
+      <view class="goal-icon">{{item.icon}}</view>
+      <view class="goal-name">{{item.name}}</view>
+    </view>
+  </scroll-view>
+
+  <!-- Muscle Grid (Fallback for Map) -->
+  <view class="section-title">肌群选择</view>
+  <view class="muscle-grid">
+    <view class="muscle-item" wx:for="{{muscles}}" wx:key="id" bindtap="selectMuscle" data-id="{{item.id}}" data-name="{{item.name}}">
+      <view class="muscle-name">{{item.name}}</view>
+    </view>
+  </view>
+
+  <!-- AI Entry -->
+  <view class="ai-fab" bindtap="openAIChat">
+    <image class="ai-icon" src="/images/ai-icon.png"></image> <!-- Placeholder -->
+    <text>AI</text>
+  </view>
+</view>

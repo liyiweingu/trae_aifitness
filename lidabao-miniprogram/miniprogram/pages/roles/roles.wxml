@@ -1,0 +1,22 @@
+<view class="roles">
+  <view class="title">角色画像</view>
+  <block wx:for="{{roles}}" wx:key="name">
+    <view class="card">
+      <view>{{item.name}} · {{item.roleType}} · {{item.origin}}</view>
+      <view>年龄：{{item.age}} · 忌口：{{item.taboo}} · 辣度：{{item.spiceLevel}}</view>
+    </view>
+  </block>
+  <view class="form">
+    <input placeholder="姓名" value="{{form.name}}" bindinput="bind('name', $event)"/>
+    <picker mode="selector" range="{{roleTypes}}" value="{{roleIndex}}" bindchange="changeRole">
+      <view class="picker">{{form.roleType}}</view>
+    </picker>
+    <input placeholder="籍贯/哪里人" value="{{form.origin}}" bindinput="bind('origin', $event)"/>
+    <input placeholder="年龄" type="number" value="{{form.age}}" bindinput="bind('age', $event)"/>
+    <input placeholder="忌口" value="{{form.taboo}}" bindinput="bind('taboo', $event)"/>
+    <picker mode="selector" range="{{spiceOptions}}" value="{{spiceIndex}}" bindchange="changeSpice">
+      <view class="picker">{{form.spiceLevel}}</view>
+    </picker>
+    <button class="primary" bindtap="add">新增/更新</button>
+  </view>
+</view>

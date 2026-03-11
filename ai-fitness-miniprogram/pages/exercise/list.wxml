@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="header-title">{{title}}</view>
+  
+  <view class="loading" wx:if="{{loading}}">加载中...</view>
+  
+  <view class="exercise-list" wx:else>
+    <view class="exercise-card" wx:for="{{exercises}}" wx:key="id" bindtap="viewVideo" data-id="{{item.id}}" data-url="{{item.video_url}}">
+      <view class="card-header">
+        <text class="muscle-tag">{{item.muscles.name}}</text>
+        <text class="difficulty-tag {{item.difficulty}}">{{item.difficulty === 'easy' ? '入门' : (item.difficulty === 'medium' ? '进阶' : '挑战')}}</text>
+      </view>
+      <view class="exercise-name">{{item.name}}</view>
+      <view class="exercise-desc">{{item.instructions}}</view>
+      <view class="card-footer">
+        <view class="equipment">
+          <image class="equip-icon" src="/images/equipment.png"></image>
+          <text>{{item.equipment_type}}</text>
+        </view>
+        <view class="action-btn">查看动作视频</view>
+      </view>
+    </view>
+    <view class="empty-state" wx:if="{{exercises.length === 0}}">
+      <image class="empty-icon" src="/images/empty.png"></image>
+      <text>暂无相关动作</text>
+    </view>
+  </view>
+</view>

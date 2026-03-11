@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "单臂哑铃划船",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "用非工作侧的手臂支撑在稳固的物体上（如训练凳、箱子），双脚前后分立，工作侧腿部在后。尽量使躯干与地面平行以增加活动范围。让手臂自然下垂，然后向后拉动肘部，想象腋下夹着一个网球，每次重复时收紧。",
+    "MuscleWiki_Equipment_健身器械": "哑铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "引体向上",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "正握单杠，手臂和肩膀完全伸展。将身体拉起直至下巴超过单杠。然后缓慢将身体降回起始位置。",
+    "MuscleWiki_Equipment_健身器械": "单杠"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃硬拉",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "双脚中足位于杠铃下方，双手约肩宽正握杠铃。屈膝下蹲，保持背部挺直，通过伸直双腿和髋部将杠铃提起。站至完全直立并稍作停顿。屈膝并保持背部挺直，将杠铃缓慢放回地面。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "壶铃斜坡耸肩",
+    "MuscleWiki_Difficulty_难度": "新手",
+    "MuscleWiki_Description_描述": "身体前倾俯卧于训练凳后部，双脚稳踩地面，双臂自然垂于身体两侧。双手共持一只壶铃，收紧肩胛骨，仿佛试图让它们相互接触，随后放松耸肩动作。",
+    "MuscleWiki_Equipment_健身器械": "壶铃"
+  }
+]

@@ -1,0 +1,23 @@
+.family {
+  padding: 16px;
+}
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.field {
+  margin: 12px 0;
+}
+.picker {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 12px;
+}
+.primary {
+  margin-top: 16px;
+}

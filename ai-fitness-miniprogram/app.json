@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/exercise/list",
+    "pages/exercise/detail",
+    "pages/ai/chat"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI Fitness",
+    "navigationBarBackgroundColor": "#FF6B35",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF6B35",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home-active.png"
+      },
+      {
+        "pagePath": "pages/ai/chat",
+        "text": "AI教练",
+        "iconPath": "images/chat.png",
+        "selectedIconPath": "images/chat-active.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于..."
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

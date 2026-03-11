@@ -1,0 +1,28 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": [
+      "Barbell Overhead Press",
+      "Dumbbell Seated Overhead Press",
+      "Dumbbell Incline Bench Press",
+      "Cable Low Single Arm Lateral Raise"
+    ],
+    "MuscleWiki_Difficulty_难度等级": [
+      "Intermediate",
+      "Novice",
+      "Beginner",
+      "Novice"
+    ],
+    "MuscleWiki_Description_描述": [
+      "1. Take a roughly shoulder width grip. There should be a straight line from your elbow to fist (vertical forearms).\\n2. Pull your chin back and press the weight toward the ceiling by extending at the elbow joint and flexing at the shoulder joint.\\n3. Press until your elbows are extended and push your head forward slightly.\\n4. Return to the start position with control. Pulling your chin back to allow the bar to pass your face safely.",
+      "1. Sit on a bench with back support. Raise the dumbbells to shoulder height with your palms forward.\\n2. Raise the dumbbells upwards and pause at the contracted position.\\n3. Lower the weights back to starting position.",
+      "1. Lay flat on the incline bench with your feet on the ground. Raise the dumbbells until you have straight arms.\\n2. Lower the dumbbells to your mid chest\\n3. Raise the dumbbells until you've locked your elbows.",
+      "1. Use a handle attachment with the cable set all the way to the bottom of the machine.\\n2. You should vertically abduct at the shoulder raising your arm straight out to the side.\\n3. Raise until your arm is parallel with the ground and then back to the starting position."
+    ],
+    "MuscleWiki_Equipment_健身器械": [
+      "Barbell",
+      "Dumbbell",
+      "Dumbbell",
+      "Cable"
+    ]
+  }
+]

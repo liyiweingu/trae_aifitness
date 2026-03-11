@@ -1,0 +1,10 @@
+.login {
+  padding: 24px;
+}
+.title {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.primary {
+  margin: 8px 0;
+}

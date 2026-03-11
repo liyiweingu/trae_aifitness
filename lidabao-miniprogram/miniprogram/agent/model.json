@@ -1,0 +1,5 @@
+{
+  "provider": "custom",
+  "endpoint": "https://api.example.com/agent",
+  "model": "lidabao-recommender-v1"
+}

@@ -1,0 +1,22 @@
+.library {
+  padding: 16px;
+}
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.item {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.name {
+  font-size: 16px;
+  font-weight: 600;
+}
+.meta {
+  color: #666;
+  margin-top: 4px;
+}

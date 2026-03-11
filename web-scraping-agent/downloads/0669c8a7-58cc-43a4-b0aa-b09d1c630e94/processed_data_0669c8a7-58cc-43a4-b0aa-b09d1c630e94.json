@@ -1,0 +1,26 @@
+[
+  {
+    "MuscleWiki_ExerciseName_动作名称": "引体向上",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "1. 双手握杠，间距与肩同宽，掌心朝上；2. 身体悬垂、双臂完全伸直，向上拉起直至下巴超过杠面；3. 缓慢回到起始位置，重复动作。",
+    "MuscleWiki_Equipment_健身器械": "单杠"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "杠铃弯举",
+    "MuscleWiki_Difficulty_难度": "中级",
+    "MuscleWiki_Description_描述": "1. 保持上臂静止，呼气时向前弯举杠铃，同时收缩肱二头肌；2. 继续动作直至肱二头肌完全收缩、杠铃升至肩部高度；3. 在顶峰收缩位置停顿一秒，用力挤压肱二头肌；4. 缓慢将杠铃还原至起始位置。",
+    "MuscleWiki_Equipment_健身器械": "杠铃"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃牧师椅弯举",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "1. 坐在牧师椅上，双手各持一只哑铃，手臂伸直，掌心朝上；2. 将哑铃弯举向肩部，保持上臂固定、肘部内收；3. 缓慢将哑铃降回起始位置。",
+    "MuscleWiki_Equipment_健身器械": "哑铃、牧师椅"
+  },
+  {
+    "MuscleWiki_ExerciseName_动作名称": "哑铃上斜弯举",
+    "MuscleWiki_Difficulty_难度": "初级",
+    "MuscleWiki_Description_描述": "1. 采用正握（掌心向上）持哑铃，坐在上斜凳上；2. 缓慢将哑铃举起至胸部高度；3. 还原至起始位置并重复。",
+    "MuscleWiki_Equipment_健身器械": "哑铃、上斜凳"
+  }
+]
